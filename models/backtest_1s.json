@@ -1,0 +1,49 @@
+{
+  "horizon": "1s",
+  "n_test_rows": 2080,
+  "fee_bps_per_side": 80.0,
+  "operating_points": [
+    {
+      "name": "conservative",
+      "threshold": 0.8285714387893677,
+      "n_trades": 196,
+      "n_long": 88,
+      "n_short": 108,
+      "coverage": 0.09423076923076923,
+      "precision": 0.8979591836734694,
+      "mean_net_return_per_trade": -0.015900155745353573,
+      "median_net_return_per_trade": -0.015910502528303616,
+      "total_net_return": -3.1164305260893004,
+      "win_rate_net_of_costs": 0.0,
+      "sharpe_like_ratio": -91.6534476066137
+    },
+    {
+      "name": "moderate",
+      "threshold": 0.6326530575752258,
+      "n_trades": 552,
+      "n_long": 268,
+      "n_short": 284,
+      "coverage": 0.2653846153846154,
+      "precision": 0.8478260869565217,
+      "mean_net_return_per_trade": -0.015953187802790012,
+      "median_net_return_per_trade": -0.015943301078330807,
+      "total_net_return": -8.806159667140086,
+      "win_rate_net_of_costs": 0.0,
+      "sharpe_like_ratio": -80.9927161439162
+    },
+    {
+      "name": "aggressive",
+      "threshold": 0.33333349227905273,
+      "n_trades": 1167,
+      "n_long": 425,
+      "n_short": 742,
+      "coverage": 0.5610576923076923,
+      "precision": 0.7583547557840618,
+      "mean_net_return_per_trade": -0.015987395944038228,
+      "median_net_return_per_trade": -0.015995548730275214,
+      "total_net_return": -18.65729106669261,
+      "win_rate_net_of_costs": 0.0,
+      "sharpe_like_ratio": -81.81380204886426
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "horizon": "500ms",
+  "symbol": "BTC/USD",
+  "n_warmup": 200,
+  "n_runs": 5000,
+  "buffer_len": 80,
+  "threshold": 0.3,
+  "platform": "macOS-14.4.1-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "python_version": "3.13.2",
+  "stages": {
+    "feature_computation": {
+      "name": "feature_computation",
+      "n": 5000,
+      "p50_ns": 3614792.0,
+      "p95_ns": 4074083.0,
+      "p99_ns": 4419000.0,
+      "max_ns": 13434625.0,
+      "mean_ns": 3630957.552
+    },
+    "onnx_inference_and_gate": {
+      "name": "onnx_inference_and_gate",
+      "n": 5000,
+      "p50_ns": 64625.0,
+      "p95_ns": 74583.0,
+      "p99_ns": 109250.0,
+      "max_ns": 283250.0,
+      "mean_ns": 66719.3734
+    },
+    "raw_predict_inference_and_gate": {
+      "name": "raw_predict_inference_and_gate",
+      "n": 5000,
+      "p50_ns": 288583.0,
+      "p95_ns": 347542.0,
+      "p99_ns": 409000.0,
+      "max_ns": 19845333.0,
+      "mean_ns": 303021.8974
+    },
+    "end_to_end_onnx": {
+      "name": "end_to_end_onnx",
+      "n": 5000,
+      "p50_ns": 3953875.0,
+      "p95_ns": 4766459.0,
+      "p99_ns": 5474250.0,
+      "max_ns": 16739166.0,
+      "mean_ns": 4000077.6666
+    },
+    "end_to_end_raw_predict": {
+      "name": "end_to_end_raw_predict",
+      "n": 5000,
+      "p50_ns": 4159458.0,
+      "p95_ns": 4533542.0,
+      "p99_ns": 4759750.0,
+      "max_ns": 33268708.0,
+      "mean_ns": 4187060.5154
+    }
+  }
+}

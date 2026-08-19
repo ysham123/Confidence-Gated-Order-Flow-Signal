@@ -1,0 +1,15 @@
+websockets>=12.0
+polars>=1.9
+numpy>=1.26
+xgboost>=2.1
+scikit-learn>=1.5
+onnx>=1.16
+skl2onnx>=1.17
+onnxmltools>=1.13
+onnxruntime>=1.19
+matplotlib>=3.9
+plotly>=5.24
+pyarrow>=17.0
+pytest>=8.3
+pytest-asyncio>=1.0
+
