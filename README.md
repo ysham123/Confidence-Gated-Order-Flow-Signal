@@ -1,27 +1,14 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="Confidence-Gated Order Flow Signal — Selective prediction with Polars and ONNX Runtime" width="100%" />
-</p>
+# Confidence-Gated Order Flow Signal
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.13-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
-  <img src="https://img.shields.io/badge/Features-Polars-0F172A?style=flat-square&logo=polars&logoColor=38BDF8" alt="Polars" />
-  <img src="https://img.shields.io/badge/Inference-ONNX_Runtime_(65µs_p50)-0F172A?style=flat-square&logo=onnx&logoColor=2DD4BF" alt="ONNX Runtime" />
-</p>
-
-<p align="center">
-  <a href="#results">Results</a> ·
-  <a href="#architecture">Architecture</a> ·
-  <a href="#quickstart">Quickstart</a> ·
-  <a href="#data">Data</a> ·
-  <a href="#methodology">Methodology</a> ·
-  <a href="#limitations">Limitations</a>
-</p>
-
----
+![Python](https://img.shields.io/badge/Python-3.13-18181B?style=flat-square&logo=python&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-features-18181B?style=flat-square)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-65µs_p50-18181B?style=flat-square)
 
 A confidence-gated short-horizon order-flow signal, trained and evaluated with a leakage-safe temporal split and a measured (not estimated) inference latency budget, running live against a real cryptocurrency exchange feed.
 
-Pure Python throughout; no C++ or Rust anywhere in this pipeline. Speed comes from tool choice (**Polars** for bulk feature computation, **ONNX Runtime** for inference), not hand-written low-level code.
+Pure Python throughout; no C++ or Rust anywhere in this pipeline. Speed comes from tool choice (Polars for bulk feature computation, ONNX Runtime for inference), not hand-written low-level code.
+
+[Results](#results) · [Architecture](#architecture) · [Quickstart](#quickstart) · [Data](#data) · [Methodology](#methodology) · [Limitations](#limitations)
 
 ## Results
 
